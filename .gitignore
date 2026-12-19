@@ -1,0 +1,10 @@
+.lavish/
+.claude/settings.local.json
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Third-party skill with ~120 MB of assets; reinstall it from skills-lock.json
+.claude/skills/design-taste-frontend/

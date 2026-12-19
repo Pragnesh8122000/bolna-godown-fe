@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "design-taste-frontend": {
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "computedHash": "885144af31d84c86a175239f5afed5a1873440fb5238efd2c8ea100b48f9d445",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "lavish": {
+      "commit": "6a03f33c0d4e932f601948aaf93a1ccb4180979d",
+      "computedHash": "70cc3775fd9619f383d152fc949346a010c8317a336a5205671adb4aae3e0c61",
+      "skillPath": "skills/lavish/SKILL.md",
+      "source": "kunchenguid/lavish-axi",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
